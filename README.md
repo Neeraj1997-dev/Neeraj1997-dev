@@ -12,7 +12,7 @@
 
 ### 👨‍💻 About Me
 
-I’m a **Data Engineering Lead with 7+ years of experience in software engineering**, including **2+ years specializing in Data Engineering** and **5+ years in Full Stack Development and DevOps**.
+I’m a **Data Engineering Lead with 7+ years of experience in software engineering**, including **4+ years specializing in Data Engineering** and **3 years in Full Stack Development and DevOps**.
 
 I specialize in designing and building **scalable, cloud-native data platforms** that power analytics, reporting, and AI-driven applications.
 
